@@ -14,7 +14,7 @@ Feel free to check out (and steal) my agentic setup: [🤖 Claudia's](https://gi
 
 ### 🎓 Teaching & learning
 
-[**📚 Data & AI with Forbes**](https://github.com/bforbesc/Data-AI-with-Forbes) is my learning hub: courses, beginner notebooks, historical project case studies, and recommended resources.
+[**📚 AI with Forbes**](https://github.com/bforbesc/ai-with-forbes) is my home for teaching AI: hands-on material to help anyone understand how AI works and build with it.
 
 ### 📚 Writing
 
